@@ -12,7 +12,7 @@ const projects=[
 {name:"Dastarkhwan Admin",cat:"app",label:"Admin Dashboard",desc:"Restaurant order management dashboard — orders, status aur business control ek jagah.",tags:["Dashboard","Admin","Orders"],live:"",repo:"https://github.com/hammadahmadghalib/Dastarkhwan-Admin"},
 {name:"JustGlow",cat:"store",label:"Beauty / Skincare",desc:"Beauty & skincare brand website with clean product presentation.",tags:["JavaScript","Beauty","Branding"],live:"https://hammadahmadghalib.github.io/justglow/",repo:"https://github.com/hammadahmadghalib/justglow"},
 {name:"Billing System",cat:"app",label:"Billing Web App",desc:"Web-based billing system for shop sales, bills aur records management.",tags:["JavaScript","Billing","Records"],live:"https://hammadahmadghalib.github.io/Billing-System/",repo:"https://github.com/hammadahmadghalib/Billing-System"},
-{name:"Urban Hide",cat:"website",label:"Brand Website",desc:"Modern brand website with bold visuals aur responsive design.",tags:["CSS","Branding","Responsive"],live:"",repo:"https://github.com/hammadahmadghalib/urban_hide"}
+{name:"Urban Hide",cat:"website",label:"Brand Website",desc:"Modern brand website with bold visuals aur responsive design.",tags:["CSS","Branding","Responsive"],live:"https://urban-hide-store.vercel.app/",repo:"https://github.com/hammadahmadghalib/urban_hide"}
 ];
 const grid=document.getElementById('projectGrid');
 function render(filter){
