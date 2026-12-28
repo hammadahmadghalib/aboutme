@@ -77,3 +77,14 @@ footer .small{font-size:13px;margin-top:6px}
   .stats{gap:26px}
   .section{padding:52px 6vw}
 }
+
+/* Real SVG icons (2026-12-28) */
+.card .icon{color:var(--gold);width:52px;height:52px;display:flex;align-items:center;justify-content:center;border:1px solid var(--line);border-radius:14px;background:rgba(212,175,55,.08);margin-bottom:16px}
+.card .icon svg{width:28px;height:28px;display:block}
+.btn{display:inline-flex;align-items:center;gap:9px}
+.btn svg{flex:none;display:block}
+.socials a{display:inline-flex;align-items:center;gap:8px}
+.socials a svg{width:20px;height:20px;display:block}
+.wa-float{color:#fff}
+.wa-float svg{width:30px;height:30px;display:block}
+.wa-float:hover{transform:scale(1.06)}
